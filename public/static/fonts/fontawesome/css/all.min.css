@@ -1,0 +1,415 @@
+/*!
+ * Font Awesome Free 5.15.4 (Ecommerce Icons)
+ * Copyright 2012-2021 Font Awesome
+ * License - https://fontawesome.com/license/free (Icons: CC BY 4.0, Fonts: SIL OFL 1.1, Code: MIT License)
+ */
+
+@font-face {
+  font-family: "Font Awesome 5 Free";
+  font-style: normal;
+  font-weight: 900;
+  font-display: block;
+  src: url("../webfonts/fa-solid-900.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Font Awesome 5 Free";
+  font-style: normal;
+  font-weight: 400;
+  font-display: block;
+  src: url("../webfonts/fa-regular-400.woff2") format("woff2");
+}
+
+.fa,
+.fas,
+.far,
+.fal,
+.fad,
+.fab {
+  -moz-osx-font-smoothing: grayscale;
+  -webkit-font-smoothing: antialiased;
+  display: inline-block;
+  font-style: normal;
+  font-variant: normal;
+  text-rendering: auto;
+  line-height: 1;
+}
+
+.fas {
+  font-family: "Font Awesome 5 Free";
+  font-weight: 900;
+}
+
+.far {
+  font-family: "Font Awesome 5 Free";
+  font-weight: 400;
+}
+
+/* Core Icons */
+.fa-search::before {
+  content: "\f002";
+}
+.fa-heart::before {
+  content: "\f004";
+}
+.fa-star::before {
+  content: "\f005";
+}
+.fa-user::before {
+  content: "\f007";
+}
+.fa-home::before {
+  content: "\f015";
+}
+.fa-search-plus::before {
+  content: "\f00e";
+}
+.fa-times::before {
+  content: "\f00d";
+}
+.fa-check::before {
+  content: "\f00c";
+}
+.fa-plus::before {
+  content: "\f067";
+}
+.fa-minus::before {
+  content: "\f068";
+}
+
+/* Shopping Icons */
+.fa-shopping-cart::before {
+  content: "\f07a";
+}
+.fa-shopping-bag::before {
+  content: "\f290";
+}
+.fa-credit-card::before {
+  content: "\f09d";
+}
+.fa-money-bill::before {
+  content: "\f0d6";
+}
+.fa-truck::before {
+  content: "\f0d1";
+}
+.fa-clipboard-check::before {
+  content: "\f46c";
+}
+
+/* Arrow Icons */
+.fa-chevron-up::before {
+  content: "\f077";
+}
+.fa-chevron-down::before {
+  content: "\f078";
+}
+.fa-chevron-left::before {
+  content: "\f053";
+}
+.fa-chevron-right::before {
+  content: "\f054";
+}
+.fa-arrow-up::before {
+  content: "\f062";
+}
+.fa-arrow-down::before {
+  content: "\f063";
+}
+
+/* UI Icons */
+.fa-bars::before {
+  content: "\f0c9";
+}
+.fa-list::before {
+  content: "\f03a";
+}
+.fa-grid-3x3::before {
+  content: "\f00a";
+}
+.fa-filter::before {
+  content: "\f0b0";
+}
+.fa-sort::before {
+  content: "\f0dc";
+}
+.fa-sort-up::before {
+  content: "\f0de";
+}
+.fa-sort-down::before {
+  content: "\f0dd";
+}
+
+/* Communication Icons */
+.fa-phone::before {
+  content: "\f095";
+}
+.fa-envelope::before {
+  content: "\f0e0";
+}
+.fa-comment::before {
+  content: "\f075";
+}
+.fa-comments::before {
+  content: "\f086";
+}
+
+/* Social Icons */
+.fa-facebook::before {
+  content: "\f09a";
+}
+.fa-twitter::before {
+  content: "\f099";
+}
+.fa-instagram::before {
+  content: "\f16d";
+}
+.fa-youtube::before {
+  content: "\f167";
+}
+
+/* Other Essential Icons */
+.fa-eye::before {
+  content: "\f06e";
+}
+.fa-eye-slash::before {
+  content: "\f070";
+}
+.fa-lock::before {
+  content: "\f023";
+}
+.fa-unlock::before {
+  content: "\f09c";
+}
+.fa-key::before {
+  content: "\f084";
+}
+.fa-cog::before {
+  content: "\f013";
+}
+.fa-spinner::before {
+  content: "\f110";
+}
+.fa-circle-notch::before {
+  content: "\f1ce";
+}
+.fa-question-circle::before {
+  content: "\f059";
+}
+.fa-info-circle::before {
+  content: "\f05a";
+}
+.fa-exclamation-circle::before {
+  content: "\f06a";
+}
+.fa-exclamation-triangle::before {
+  content: "\f071";
+}
+
+/* Animation Classes */
+.fa-spin {
+  -webkit-animation: fa-spin 2s infinite linear;
+  animation: fa-spin 2s infinite linear;
+}
+
+.fa-pulse {
+  -webkit-animation: fa-spin 1s infinite steps(8);
+  animation: fa-spin 1s infinite steps(8);
+}
+
+@-webkit-keyframes fa-spin {
+  0% {
+    -webkit-transform: rotate(0deg);
+    transform: rotate(0deg);
+  }
+  100% {
+    -webkit-transform: rotate(360deg);
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes fa-spin {
+  0% {
+    -webkit-transform: rotate(0deg);
+    transform: rotate(0deg);
+  }
+  100% {
+    -webkit-transform: rotate(360deg);
+    transform: rotate(360deg);
+  }
+}
+
+/* Size Classes */
+.fa-xs {
+  font-size: 0.75em;
+  line-height: 0.08333em;
+  vertical-align: 0.125em;
+}
+
+.fa-sm {
+  font-size: 0.875em;
+  line-height: 0.07143em;
+  vertical-align: 0.05357em;
+}
+
+.fa-lg {
+  font-size: 1.33333em;
+  line-height: 0.75em;
+  vertical-align: -0.0667em;
+}
+
+.fa-2x {
+  font-size: 2em;
+}
+
+.fa-3x {
+  font-size: 3em;
+}
+
+/* Utility Classes */
+.fa-fw {
+  text-align: center;
+  width: 1.25em;
+}
+
+.fa-border {
+  border: solid 0.08em #eee;
+  border-radius: 0.1em;
+  padding: 0.2em 0.25em 0.15em;
+}
+
+.fa-pull-left {
+  float: left;
+  margin-right: 0.3em;
+}
+
+.fa-pull-right {
+  float: right;
+  margin-left: 0.3em;
+}
+
+/* Stacking */
+.fa-stack {
+  display: inline-block;
+  height: 2em;
+  line-height: 2em;
+  position: relative;
+  vertical-align: middle;
+  width: 2em;
+}
+
+.fa-stack-1x,
+.fa-stack-2x {
+  left: 0;
+  position: absolute;
+  text-align: center;
+  width: 100%;
+}
+
+.fa-stack-1x {
+  line-height: inherit;
+}
+
+.fa-stack-2x {
+  font-size: 2em;
+}
+
+/* Color Classes */
+.text-primary .fa,
+.text-primary .fas,
+.text-primary .far {
+  color: #007bff;
+}
+
+.text-success .fa,
+.text-success .fas,
+.text-success .far {
+  color: #28a745;
+}
+
+.text-warning .fa,
+.text-warning .fas,
+.text-warning .far {
+  color: #ffc107;
+}
+
+.text-danger .fa,
+.text-danger .fas,
+.text-danger .far {
+  color: #dc3545;
+}
+
+.text-muted .fa,
+.text-muted .fas,
+.text-muted .far {
+  color: #6c757d;
+}
+
+/* Icon specific styling for ecommerce */
+.fa-star.text-warning {
+  color: #ffc107 !important;
+}
+
+.fa-heart {
+  cursor: pointer;
+  transition: color 0.3s ease;
+}
+
+.fa-heart:hover {
+  color: #dc3545;
+}
+
+.fa-shopping-cart {
+  position: relative;
+}
+
+.fa-search {
+  color: #007bff;
+}
+
+.fa-truck.text-success {
+  color: #28a745 !important;
+}
+
+/* Custom ecommerce icon combinations */
+.rating-stars .fa-star {
+  color: #ddd;
+  font-size: 0.9em;
+}
+
+.rating-stars .fa-star.active,
+.stars-active .fa-star {
+  color: #ffc107;
+}
+
+.icon-sm {
+  font-size: 0.875em;
+}
+
+.icon-lg {
+  font-size: 1.25em;
+}
+
+/* Responsive icon sizes */
+@media (max-width: 576px) {
+  .fa-lg {
+    font-size: 1.2em;
+  }
+
+  .fa-2x {
+    font-size: 1.5em;
+  }
+}
+
+/* Additional utility classes for spacing */
+.fa + .text,
+.fas + .text,
+.far + .text {
+  margin-left: 0.5em;
+}
+
+.text + .fa,
+.text + .fas,
+.text + .far {
+  margin-left: 0.5em;
+}
